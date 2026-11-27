@@ -1,0 +1,6 @@
+[
+  { "file": "1-cover.jpg", "path": "/?shot=cover", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-penduduk.jpg", "path": "/?shot=penduduk", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-ekonomi.jpg", "path": "/?shot=ekonomi", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.jpg", "path": "/?shot=phone", "viewport": { "width": 390, "height": 844 } }
+]
